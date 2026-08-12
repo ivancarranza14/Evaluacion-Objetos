@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Puestos</title>
+
+    <link rel="stylesheet" href="cine3.css">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <!-- Escenario -->
+        <div class="escenario"></div>
+
+        <h2>HAY UNA DISTANCIA DE 7 METROS</h2>
+
+        <!-- Mapa -->
+        <section id="mapa" class="mapa">
+
+            <!-- Bloque izquierdo -->
+            <div class="bloque-izquierdo" id="bloqueIzquierdo"></div>
+
+            <!-- Bloque principal -->
+            <div class="bloque-principal" id="bloquePrincipal"></div>
+
+        </section>
+
+        <!-- Leyenda -->
+        <section class="leyenda">
+
+            <div class="item">
+                <div class="color disponible"></div>
+                <span>Disponible</span>
+            </div>
+
+            <div class="item">
+                <div class="color seleccionada"></div>
+                <span>Seleccionada</span>
+            </div>
+
+            <div class="item">
+                <div class="color ocupada"></div>
+                <span>Ocupada</span>
+            </div>
+
+        </section>
+
+        <!-- Información -->
+        <section class="informacion">
+
+            <h3>Puestos seleccionados</h3>
+
+            <ul id="listaSeleccionados">
+
+            </ul>
+
+            <p>
+                Total seleccionados:
+                <strong id="cantidadSeleccionados">0</strong>
+                / 6
+            </p>
+
+        </section>
+
+        <!-- Compra -->
+        <section class="compra">
+
+            <button id="btnComprar">
+                COMPRAR SILLAS
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="cine3.js"></script>
+
+</body>
+</html>

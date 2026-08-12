@@ -1,0 +1,263 @@
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+.contenedor{
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ===========================
+        ESCENARIO
+=========================== */
+
+.escenario{
+    width:80%;
+    height:35px;
+    margin:20px auto;
+    background:white;
+    border-radius:100px;
+    box-shadow:0 10px 15px rgba(0,0,0,.4);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:22px;
+}
+
+/* ===========================
+        MAPA
+=========================== */
+
+.mapa{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:70px;
+    margin-bottom:40px;
+}
+
+/* Bloques */
+
+.bloque-izquierdo,
+.bloque-principal{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+/* Filas */
+
+.fila{
+    display:flex;
+    gap:5px;
+    justify-content:center;
+}
+
+/* ===========================
+        SILLAS
+=========================== */
+
+.silla{
+    width:42px;
+    height:38px;
+
+    border:1px solid #777;
+    border-radius:3px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:11px;
+    cursor:pointer;
+
+    transition:.2s;
+    user-select:none;
+}
+
+.silla:hover{
+    transform:scale(1.08);
+}
+
+/* ===========================
+        ESTADOS
+=========================== */
+
+.disponible{
+    background:#8CFF1A;
+}
+
+.disponible:hover{
+    background:#6be000;
+}
+
+.seleccionada{
+    background:#2196F3;
+    color:white;
+}
+
+.ocupada{
+    background:#9C27B0;
+    color:white;
+    cursor:not-allowed;
+}
+
+.vip{
+    background:#3F51B5;
+    color:white;
+}
+
+/* ===========================
+        LEYENDA
+=========================== */
+
+.leyenda{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+
+    margin:40px 0;
+}
+
+.item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.color{
+
+    width:25px;
+    height:25px;
+
+    border-radius:5px;
+    border:1px solid #555;
+}
+
+/* ===========================
+      INFORMACIÓN
+=========================== */
+
+.informacion{
+
+    width:350px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+.informacion h3{
+
+    text-align:center;
+    margin-bottom:15px;
+}
+
+#listaSeleccionados{
+
+    min-height:120px;
+
+    list-style:none;
+
+    margin-bottom:15px;
+}
+
+#listaSeleccionados li{
+
+    padding:6px;
+    border-bottom:1px solid #ddd;
+}
+
+.informacion p{
+
+    text-align:center;
+    font-size:18px;
+}
+
+/* ===========================
+        BOTÓN
+=========================== */
+
+.compra{
+
+    display:flex;
+    justify-content:center;
+
+    margin-top:35px;
+}
+
+#btnComprar{
+
+    padding:15px 40px;
+
+    font-size:18px;
+
+    background:#1E88E5;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#btnComprar:hover{
+
+    background:#1565C0;
+}
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    .mapa{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:40px;
+    }
+
+    .leyenda{
+
+        flex-wrap:wrap;
+    }
+
+    .silla{
+
+        width:34px;
+        height:32px;
+
+        font-size:10px;
+    }
+
+}
